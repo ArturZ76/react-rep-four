@@ -1,7 +1,12 @@
 // import { Counter } from "./components/Counter";
 // import { LoginCard } from "./components/LoginCard";
 // import { UserDashboard } from "./components/UserDashboard";
-import { SimpleCounter } from "./components/SimpleCounter";
+// import { SimpleCounter } from "./components/SimpleCounter";
+// import { PrevStateCounter } from "./components/PrevStateCounter";
+// import { BatchingCounter } from "./components/BatchingCounter";
+// import { UserProfile } from "./components/UserProfile";
+// import { ToDoList } from "./components/ToDoList";
+import { ShoppingCard } from "./components/ShoppingCard";
 
 function App() {
   return (
@@ -13,7 +18,14 @@ function App() {
       <LoginCard />
       <UserDashboard isPremium={true} /> */}
 
-      <SimpleCounter />
+      {/* <SimpleCounter /> */}
+
+      {/* <PrevStateCounter /> */}
+      {/* <BatchingCounter /> */}
+      {/* <UserProfile /> */}
+      {/* <ToDoList /> */}
+
+      <ShoppingCard />
     </div>
   );
 }
